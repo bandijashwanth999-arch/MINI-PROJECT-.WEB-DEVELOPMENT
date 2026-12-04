@@ -6,7 +6,7 @@ Branch : cyber security
 
 Section : 21
 
-MINI_PROJECT:
+course: Web development
 
 projects Titles: personal portfolio
 
