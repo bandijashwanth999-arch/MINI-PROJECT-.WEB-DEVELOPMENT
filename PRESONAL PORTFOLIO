@@ -3,13 +3,13 @@
 <head>
     <title>My Portfolio</title>
     <style>
-        body {
-            background-color: lightblue;
+        body {z
+            background-color:grey;
             font-family: Arial;
             text-align: center;
         }
         h1 {
-            color: darkblue;
+            color: black;
         }
         h2 {
             color: green;
@@ -23,27 +23,34 @@
     </style>
 </head>
 <body>
+
     <h1>My Personal Portfolio</h1>
+
     <div class="box">
         <h2>About Me</h2>
         <p>Hello! My name is jashwanth.</p>
         <p>I am a first-year B.Tech student.</p>
     </div>
+
     <div class="box">
         <h2>Education</h2>
         <p>B.Tech - Computer Science Engineering</p>
     </div>
+
     <div class="box">
         <h2>My Skills</h2>
         <p>HTML | Python | Communication</p>
     </div>
+
     <div class="box">
         <h2>My Hobbies</h2>
         <p>Playing games, listening to music, and coding.</p>
     </div>
+
     <div class="box">
         <h2>Contact</h2>
         <p>Email: bandijashwanth444@gmail.com</p>
     </div>
+
 </body>
 </html>
