@@ -6,6 +6,9 @@ Branch : cyber security
 
 Section : 21
 
-projects Titles:
+MINI_PROJECT:
 
-            MINI_PROJECT: Personal Portfolio Website  
+projects Titles: personal portfolio
+
+
+ 
